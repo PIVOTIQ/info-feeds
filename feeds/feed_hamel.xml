@@ -8,11 +8,11 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:48:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:44:09 +0000</lastBuildDate>
     <item>
-      <title>Automated Machine Learning — A Paradigm Shift That Accelerates Data Scientist Productivity @ Airbnb</title>
+      <title>Automated Machine Learning â A Paradigm Shift That Accelerates Data Scientist Productivity @ Airbnb</title>
       <link>https://medium.com/airbnb-engineering/automated-machine-learning-a-paradigm-shift-that-accelerates-data-scientist-productivity-airbnb-f1f8a10d61f8</link>
-      <description>Automated Machine Learning — A Paradigm Shift That Accelerates Data Scientist Productivity @ Airbnb</description>
+      <description>Automated Machine Learning â A Paradigm Shift That Accelerates Data Scientist Productivity @ Airbnb</description>
       <guid isPermaLink="false">https://medium.com/airbnb-engineering/automated-machine-learning-a-paradigm-shift-that-accelerates-data-scientist-productivity-airbnb-f1f8a10d61f8</guid>
       <pubDate>Wed, 10 May 2017 00:00:00 +0000</pubDate>
     </item>
@@ -199,9 +199,9 @@
       <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>What We’ve Learned From A Year of Building with LLMs</title>
+      <title>What Weâve Learned From A Year of Building with LLMs</title>
       <link>https://applied-llms.org/</link>
-      <description>What We’ve Learned From A Year of Building with LLMs</description>
+      <description>What Weâve Learned From A Year of Building with LLMs</description>
       <guid isPermaLink="false">https://applied-llms.org/</guid>
       <pubDate>Sat, 01 Jun 2024 00:00:00 +0000</pubDate>
     </item>
@@ -297,9 +297,9 @@
       <pubDate>Thu, 26 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>“It’s Hard to Eval” Is a Product Smell</title>
+      <title>âItâs Hard to Evalâ Is a Product Smell</title>
       <link>https://hamel.dev/./blog/posts/eval-smell/index.html</link>
-      <description>“It’s Hard to Eval” Is a Product Smell</description>
+      <description>âItâs Hard to Evalâ Is a Product Smell</description>
       <guid isPermaLink="false">https://hamel.dev/./blog/posts/eval-smell/index.html</guid>
       <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
     </item>
@@ -325,9 +325,9 @@
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Claude’s new auto eval tool</title>
+      <title>Claudeâs new auto eval tool</title>
       <link>https://hamel.dev/./blog/posts/claude-auto-evals/index.html</link>
-      <description>Claude’s new auto eval tool</description>
+      <description>Claudeâs new auto eval tool</description>
       <guid isPermaLink="false">https://hamel.dev/./blog/posts/claude-auto-evals/index.html</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
