@@ -8,7 +8,38 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:20:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:06:11 +0000</lastBuildDate>
+    <item>
+      <title>0.173.0</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.173.0</link>
+      <description>## New Features
+
+- Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)
+- Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\widetilde` over a single character. (#62550, #62554, #62577)
+- Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request. (#62552)
+- Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from running. (#62831)
+- Administrators can block both scheduled and manual daemon updates by setting `features.daemon_updates = false` in managed `requirements.toml` or local MDM policy. (#62690)
+- Codex automatically discovers OAuth endpoints published by a config server when `config_server.oauth` is omitted. (#62824)
+
+## Bug Fixes
+
+- Open sidebar previews refresh when files change on disk, even when an editor replaces the file on save. (#62583)
+- Pasting an image path creates a private copy, so the attachment survives moving or deleting the original before sending. (#62687)
+- The Agents overview refreshes Cloud thread names, status, and unread indicators when another client makes changes. (#62858)
+- The task mention picker now fuzzy-matches the titles you see and keeps recent threads in the results. (#62691)
+- Running threads pick up updated approval requirements and Guardian policies when you reload configuration, sign in, or sign out. (#62585, #62614)
+- Codex can report why the server rejected a WebSocket request, including when it was too large, even if the upload stalls or fails. (#62749, #62771)
+
+## Documentation
+
+- The TUI style guide shows how to pair a keyboard shortcut with its action and style hints such as `esc close`. (#62560)
+
+## Chores
+
+- Smaller npm packages reduce the download size when installing or updating Codex. (#62643)</description>
+      <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.173.0</guid>
+      <pubDate>Wed, 02 Dec 2026 02:16:28 +0000</pubDate>
+    </item>
     <item>
       <title>0.172.0</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.172.0</link>
