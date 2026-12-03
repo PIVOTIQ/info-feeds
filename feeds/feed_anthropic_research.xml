@@ -13,7 +13,15 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:08:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:29:56 +0000</lastBuildDate>
+    <item>
+      <title>Wellbeing and AI use: A study of 2,000 Claude users</title>
+      <link>https://www.anthropic.com/research/wellbeing-ai-use</link>
+      <description>We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/wellbeing-ai-use</guid>
+      <category>Societal Impacts</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Migrating our Messages API to Rust</title>
       <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
@@ -197,14 +205,6 @@
       <guid isPermaLink="false">https://www.anthropic.com/research/claude-shaped-science</guid>
       <category>Science</category>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>What work can robots do?</title>
-      <link>https://www.anthropic.com/research/what-work-can-robots-do</link>
-      <description>We built an index of how well today’s robots can perform US job tasks. Robots can already do three-quarters of physical tasks, mostly in limited settings, but are cost-competitive for just 0.3% of them.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/what-work-can-robots-do</guid>
-      <category>Economics</category>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

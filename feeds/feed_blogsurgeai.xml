@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:07:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:28:34 +0000</lastBuildDate>
     <item>
       <title>Coding Agent Harnesses Don’t Replace Good Judgment</title>
       <link>https://www.surgehq.ai/blog/coding-agent-harnesses-part-2</link>
@@ -22,6 +22,13 @@
       <description>Reinforcement learning on Surge data nearly doubled Nemotron’s workflow completion on AutomationBench, improving performance on unseen apps, information gathering, problem-solving, and policy compliance.</description>
       <guid isPermaLink="false">https://www.surgehq.ai/blog/nemotron-automationbench-training</guid>
       <pubDate>Mon, 23 Nov 2020 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>DAYJOB: Accounting — Can AI Agents Be Trusted With the Books?</title>
+      <link>https://www.surgehq.ai/blog/dayjob-accounting</link>
+      <description>DAYJOB: Accounting tests whether they can do the work of professional accountants: investigating messy evidence, catching issues nobody explicitly flagged, and knowing when not to make a change.</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/dayjob-accounting</guid>
+      <pubDate>Thu, 03 Dec 2020 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>5 Examples of the Importance of Context-Sensitivity in Data-Centric AI</title>

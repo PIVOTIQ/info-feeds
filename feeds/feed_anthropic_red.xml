@@ -13,7 +13,14 @@
       <link>https://anthropic.com/feed_anthropic_red.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:07:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:28:35 +0000</lastBuildDate>
+    <item>
+      <title>Finding logic bugs without general-purpose bug oracles</title>
+      <link>https://www.anthropic.com/research/finding-logic-bugs</link>
+      <description>Finding logic bugs without general-purpose bug oracles</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/finding-logic-bugs</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Finding and fixing an 18-year-old vulnerability in server firmware</title>
       <link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
@@ -174,13 +181,6 @@
       <description>Reverse engineering Claude's CVE-2026-2796 exploit</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/exploit</guid>
       <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Evaluating and mitigating the growing risk of LLM-discovered 0-days</title>
-      <link>https://www.anthropic.com/research/zero-days</link>
-      <description>Evaluating and mitigating the growing risk of LLM-discovered 0-days</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/zero-days</guid>
-      <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
