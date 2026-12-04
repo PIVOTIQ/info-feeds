@@ -13,7 +13,14 @@
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership.html</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:27:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:48:57 +0000</lastBuildDate>
+    <item>
+      <title>日本の保険事業者が知っておくべき「2027年の必須課題」トップ10</title>
+      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/insurance-issue2027.html</link>
+      <description>日本の保険事業者が2027年に向けて優先的に取り組むべき10の必須課題を、「事業変革領域」と「変革基盤領域」の2つの観点から提示。地政学リスクやAIによるテクノロジー革新、規制変化などの中で、持続的成長と企業価値向上に向けた経営変革のヒントを解説します。</description>
+      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/insurance-issue2027.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0919</pubDate>
+    </item>
     <item>
       <title>2026年12月 サプライチェーンの制約が常態化する中で、リーダーが持つべき視点 サプライチェーンの混乱：「不安定」が当たり前の時代へ</title>
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/supply-chain-disruption-instability-new-normal.html</link>
@@ -36,17 +43,17 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0919</pubDate>
     </item>
     <item>
-      <title>恐れなき委任\―AIとともに経営を動かすリスクガバナンスアーキテクチャ実証実験</title>
-      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/risk-governance-architecture.html</link>
-      <description>AIに経営を任せると、何が起きるのか。PwCはオフィス内の仮設店舗で、AI自律運営の実証実験を行いました。本稿では、運営記録と10領域の専門家による評価をもとに、AI活用を成果につなげる条件と、企業が今取り組むべきリスクガバナンスの設計を考察します。</description>
-      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/risk-governance-architecture.html</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
-    </item>
-    <item>
       <title>衛星データで「観る」から「動かす」へ データとAIによる産業・業務変革の未来 FDE（Forward Deployed Engineer）の視点から考える「業務実装」</title>
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</link>
       <description>本レポートでは、衛星データを企業内・外部データやAIと組み合わせることで生み出し得る経済価値と市場ポテンシャルを整理するとともに、データ活用が「観る」段階から、意思決定や実行を「動かす」段階へどのように広がるかを考察します。さらに、FDEの視点も踏まえ、衛星データを実際の企業業務へ組み込むための業務起点の実装アプローチを提示します。</description>
       <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
+    </item>
+    <item>
+      <title>恐れなき委任\―AIとともに経営を動かすリスクガバナンスアーキテクチャ実証実験</title>
+      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/risk-governance-architecture.html</link>
+      <description>AIに経営を任せると、何が起きるのか。PwCはオフィス内の仮設店舗で、AI自律運営の実証実験を行いました。本稿では、運営記録と10領域の専門家による評価をもとに、AI活用を成果につなげる条件と、企業が今取り組むべきリスクガバナンスの設計を考察します。</description>
+      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/risk-governance-architecture.html</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
     </item>
     <item>
@@ -90,13 +97,6 @@
       <description>中国製薬企業に対する見方は、この10年で大きく変わりました。本稿では、今や新薬研究の担い手であり、グローバル製薬業界における有力な取引相手となっている中国製薬企業の動向に焦点を当て、どのように創薬力と国際競争力を備えるに至ったかを解説します。</description>
       <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/pharma-innovation-compass.html</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0919</pubDate>
-    </item>
-    <item>
-      <title>自動創薬社会と未来の医療社会（上）\―創薬機能の社会化と日本創薬基盤の再設計\―</title>
-      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/automated-drug-discovery-01.html</link>
-      <description>AIの進化やリアルワールドデータの活用拡大により、創薬プロセスは大きく変わる可能性があります。本稿では、創薬を取り巻く構造変化を「創薬機能の社会化」と捉え、「自動創薬社会」の実現に向けた医薬品企業の役割や日本の創薬基盤の在り方などについて考察します。</description>
-      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/automated-drug-discovery-01.html</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0919</pubDate>
     </item>
   </channel>
 </rss>

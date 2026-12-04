@@ -8,7 +8,41 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:27:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:48:51 +0000</lastBuildDate>
+    <item>
+      <title>0.174.0</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.174.0</link>
+      <description>## New Features
+
+- Start a Cloud chat with `codex --cloud`, or reopen one with `codex resume --cloud`. Use `--env &lt;ENV_ID&gt;` to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)
+- Browse local and connected Cloud tasks together in the Agent Command Center. With `features.tui_workspace` enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. (#64930, #62986, #62990)
+- Review `/diff` beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies. (#64258, #64211, #64254)
+- Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905)
+- Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways can populate the model picker from their `/models` endpoint. (#64795, #64791, #63807)
+- `/status` opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report. (#64772, #64396)
+
+## Bug Fixes
+
+- After a Cloud disconnect, the terminal can recover missed replies even in long chats, preserve your draft, and wait to send queued messages until history catches up. Press `Ctrl+R` if automatic reconnection fails. (#64770, #64932, #63599)
+- Read-only chats retain their restrictions across repeated resumes. Linux and Windows sandboxes also enforce filesystem restrictions when the same directory is reachable through a symlink or junction. (#64829, #64415, #64416)
+- `codex exec` honors configured approvals for new chats and inherits the saved policy and reviewer when resuming or forking. It warns when a human reviewer is required and declines requests that need interactive approval. (#63515)
+- Interrupting a turn during startup preserves the accepted prompt in history and stops a resumable shell command that was still starting. (#63523, #64753)
+- Multiline pastes keep their line breaks and indentation in terminals that send pasted text as keystrokes, preventing a pasted newline from submitting the prompt early. (#63785)
+- Arabic and Hebrew text mixed with code, URLs, or numbers displays in the correct reading order in transcripts and resume previews. Copying preserves the original text. (#63844, #63845)
+
+## Documentation
+
+- The bundled MCP status line guide shows how to lay out fields and badges and provide a plain-text fallback for older clients. (#64814)
+- The CLI README now illustrates a code change with its inline diff and a side-by-side preview of the benchmark results. (#63708)
+
+## Chores
+
+- Remote plugin installs and updates verify the digest and signature of signed archives before extracting files. (#63487, #63489)
+- Restoring long chats batches history pages and terminal writes, reducing repeated scrollback redraws. (#64005, #64204)
+- The CLI now ships with ripgrep 16.0.0 for file searches. (#63811)</description>
+      <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.174.0</guid>
+      <pubDate>Fri, 04 Dec 2026 02:05:06 +0000</pubDate>
+    </item>
     <item>
       <title>0.173.0</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.173.0</link>
