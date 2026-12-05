@@ -13,7 +13,7 @@
       <link>https://anthropic.com/engineering/feed_anthropic_engineering.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:39:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:38:13 +0000</lastBuildDate>
     <item>
       <title>Migrating our Messages API to Rust</title>
       <link>https://www.anthropic.com/research/migrating-api-to-rust</link>

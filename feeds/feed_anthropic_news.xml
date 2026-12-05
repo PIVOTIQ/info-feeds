@@ -13,7 +13,15 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:40:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:38:58 +0000</lastBuildDate>
+    <item>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <description>Joint statement from Anthropic and OpenAI on recent advances in cryptography</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <category>Announcements</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Joint statement on transition to post-quantum cryptography</title>
       <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
@@ -197,14 +205,6 @@
       <guid isPermaLink="false">https://www.anthropic.com/news/barclays-scales-claude</guid>
       <category>Announcements</category>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Claude Sonnet 5.5</title>
-      <link>https://www.anthropic.com/claude-sonnet-5-5</link>
-      <description>Introducing Claude Sonnet 5.5</description>
-      <guid isPermaLink="false">https://www.anthropic.com/claude-sonnet-5-5</guid>
-      <category>Announcements</category>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing Claude Opus 5.5</title>
@@ -1349,14 +1349,6 @@
       <guid isPermaLink="false">https://www.anthropic.com/news/claude-in-xcode</guid>
       <category>Product</category>
       <pubDate>Mon, 15 Sep 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Strengthening our safeguards through collaboration with US CAISI and UK AISI</title>
-      <link>https://www.anthropic.com/news/strengthening-our-safeguards-through-collaboration-with-us-caisi-and-uk-aisi</link>
-      <description>Strengthening our safeguards through collaboration with US CAISI and UK AISI</description>
-      <guid isPermaLink="false">https://www.anthropic.com/news/strengthening-our-safeguards-through-collaboration-with-us-caisi-and-uk-aisi</guid>
-      <category>Safeguards</category>
-      <pubDate>Fri, 12 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic is endorsing SB 53</title>
