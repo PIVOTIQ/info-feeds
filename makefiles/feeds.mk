@@ -114,20 +114,6 @@ feeds_windsurf_blog: ## Generate RSS feed for Windsurf Blog
 	$(Q)python feed_generators/windsurf_blog.py
 	$(call print_success,Windsurf Blog feed generated)
 
-.PHONY: feeds_windsurf_changelog
-feeds_windsurf_changelog: ## Generate RSS feed for Windsurf Changelog
-	$(call check_venv)
-	$(call print_info,Generating Windsurf Changelog feed)
-	$(Q)python feed_generators/windsurf_changelog.py
-	$(call print_success,Windsurf Changelog feed generated)
-
-.PHONY: feeds_windsurf_next_changelog
-feeds_windsurf_next_changelog: ## Generate RSS feed for Windsurf Next Changelog
-	$(call check_venv)
-	$(call print_info,Generating Windsurf Next Changelog feed)
-	$(Q)python feed_generators/windsurf_next_changelog.py
-	$(call print_success,Windsurf Next Changelog feed generated)
-
 .PHONY: feeds_dagster
 feeds_dagster: ## Generate RSS feed for Dagster Blog
 	$(call check_venv)

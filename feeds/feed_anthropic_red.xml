@@ -13,7 +13,28 @@
       <link>https://anthropic.com/feed_anthropic_red.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 04:41:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:41:56 +0000</lastBuildDate>
+    <item>
+      <title>Containing AI agents with honeytokens</title>
+      <link>https://www.anthropic.com/research/honeytokens</link>
+      <description>Containing AI agents with honeytokens</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/honeytokens</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Finding logic bugs without general-purpose bug oracles</title>
+      <link>https://www.anthropic.com/research/finding-logic-bugs</link>
+      <description>Finding logic bugs without general-purpose bug oracles</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/finding-logic-bugs</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Finding and fixing an 18-year-old vulnerability in server firmware</title>
+      <link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
+      <description>Finding and fixing an 18-year-old vulnerability in server firmware</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/server-firmware-vulnerability</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Updating our coordinated vulnerability disclosure policy timelines</title>
       <link>https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</link>
@@ -160,27 +181,6 @@
       <description>Assessing Claude Mythos Preview’s cybersecurity capabilities</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/mythos-preview</guid>
       <pubDate>Tue, 07 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reverse engineering Claude's CVE-2026-2796 exploit</title>
-      <link>https://www.anthropic.com/research/exploit</link>
-      <description>Reverse engineering Claude's CVE-2026-2796 exploit</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/exploit</guid>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Evaluating and mitigating the growing risk of LLM-discovered 0-days</title>
-      <link>https://www.anthropic.com/research/zero-days</link>
-      <description>Evaluating and mitigating the growing risk of LLM-discovered 0-days</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/zero-days</guid>
-      <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI models are showing a greater ability to find and exploit vulnerabilities on realistic cyber ranges</title>
-      <link>https://www.anthropic.com/research/cyber-toolkits-update</link>
-      <description>AI models are showing a greater ability to find and exploit vulnerabilities on realistic cyber ranges</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/cyber-toolkits-update</guid>
-      <pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
