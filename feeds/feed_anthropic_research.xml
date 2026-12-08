@@ -13,7 +13,15 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:31:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:56:33 +0000</lastBuildDate>
+    <item>
+      <title>Can coding agents accelerate social science?</title>
+      <link>https://www.anthropic.com/research/social-science-rct</link>
+      <description>We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
+      <category>Economics</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Measuring model capabilities for pacing the frontier</title>
       <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
@@ -197,14 +205,6 @@
       <guid isPermaLink="false">https://www.anthropic.com/research/redesigning-source-control</guid>
       <category>Engineering</category>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Investigating unintended model actions in our evaluations and internal use</title>
-      <link>https://www.anthropic.com/research/investigating-unintended-model-actions</link>
-      <description>This report describes examples of unintended model actions we’ve observed during evaluations and internal use of Claude.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/investigating-unintended-model-actions</guid>
-      <category>Alignment</category>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
