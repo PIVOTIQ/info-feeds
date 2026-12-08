@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:54:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:03:16 +0000</lastBuildDate>
     <item>
       <title>CVE-2026-145693: Microsoft Exchange Server — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145693</link>
