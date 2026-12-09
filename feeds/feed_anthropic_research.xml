@@ -13,7 +13,15 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:06:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:34:48 +0000</lastBuildDate>
+    <item>
+      <title>A new dwarf planet, hidden in public data</title>
+      <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
+      <description>Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</guid>
+      <category>Science</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Can coding agents accelerate social science?</title>
       <link>https://www.anthropic.com/research/social-science-rct</link>
@@ -197,14 +205,6 @@
       <guid isPermaLink="false">https://www.anthropic.com/research/expectations-for-the-future</guid>
       <category>Economics</category>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Redesigning source control at Anthropic</title>
-      <link>https://www.anthropic.com/research/redesigning-source-control</link>
-      <description>As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/redesigning-source-control</guid>
-      <category>Engineering</category>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

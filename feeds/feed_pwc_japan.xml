@@ -13,7 +13,14 @@
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership.html</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:03:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:33:02 +0000</lastBuildDate>
+    <item>
+      <title>市場評価に織り込まれる非財務情報開示 日本の上場企業分析が示す示唆</title>
+      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/beyond-compliance.html</link>
+      <description>非財務情報の開示要件が詳細化するなか、企業の関心は要件への対応に集中しがちです。本レポートでは、日本の上場企業を対象に、開示の特徴を探索的に比較・分析しました。その結果を基に、市場評価別の開示の違いを示すとともに、取締役会の監督への示唆を提示します。</description>
+      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/beyond-compliance.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0919</pubDate>
+    </item>
     <item>
       <title>日本の保険事業者が知っておくべき「2027年の必須課題」トップ10</title>
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/insurance-issue2027.html</link>
@@ -43,17 +50,17 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0919</pubDate>
     </item>
     <item>
-      <title>衛星データで「観る」から「動かす」へ データとAIによる産業・業務変革の未来 FDE（Forward Deployed Engineer）の視点から考える「業務実装」</title>
-      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</link>
-      <description>本レポートでは、衛星データを企業内・外部データやAIと組み合わせることで生み出し得る経済価値と市場ポテンシャルを整理するとともに、データ活用が「観る」段階から、意思決定や実行を「動かす」段階へどのように広がるかを考察します。さらに、FDEの視点も踏まえ、衛星データを実際の企業業務へ組み込むための業務起点の実装アプローチを提示します。</description>
-      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
-    </item>
-    <item>
       <title>恐れなき委任\―AIとともに経営を動かすリスクガバナンスアーキテクチャ実証実験</title>
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/risk-governance-architecture.html</link>
       <description>AIに経営を任せると、何が起きるのか。PwCはオフィス内の仮設店舗で、AI自律運営の実証実験を行いました。本稿では、運営記録と10領域の専門家による評価をもとに、AI活用を成果につなげる条件と、企業が今取り組むべきリスクガバナンスの設計を考察します。</description>
       <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/risk-governance-architecture.html</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
+    </item>
+    <item>
+      <title>衛星データで「観る」から「動かす」へ データとAIによる産業・業務変革の未来 FDE（Forward Deployed Engineer）の視点から考える「業務実装」</title>
+      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</link>
+      <description>本レポートでは、衛星データを企業内・外部データやAIと組み合わせることで生み出し得る経済価値と市場ポテンシャルを整理するとともに、データ活用が「観る」段階から、意思決定や実行を「動かす」段階へどのように広がるかを考察します。さらに、FDEの視点も踏まえ、衛星データを実際の企業業務へ組み込むための業務起点の実装アプローチを提示します。</description>
+      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
     </item>
     <item>
@@ -83,13 +90,6 @@
       <description>半導体関連事業に携わる実務者・管理者を対象に、サイバーセキュリティに関するリスク認識や対策状況、人材・体制面の課題などを調査し、企業における対策の実効性を高める上でのアプローチを整理します。</description>
       <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/cybersecurity-in-the-semiconductor.html</guid>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0919</pubDate>
-    </item>
-    <item>
-      <title>第3回年次脱炭素化状況報告書</title>
-      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/decarbonization-strategic-plan2026.html</link>
-      <description>本報告書では、2025年の企業の気候変動対策に関する目標や進捗が過去と比べてどのように変化したか、サプライチェーンエンゲージメントや製品のサステナビリティ、脱炭素化に向けたAIの活用といった主要テーマにおいて戦略・行動がどのように進化しているかを分析します。</description>
-      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/decarbonization-strategic-plan2026.html</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0919</pubDate>
     </item>
     <item>
       <title>創薬地図を塗り替える中国製薬企業と、日系製薬企業への羅針盤 第1回 中国製薬企業は今どこまで来たのか\―\―創薬力の向上、バイオ医薬品へのシフト、グローバル展開の舞台裏</title>
