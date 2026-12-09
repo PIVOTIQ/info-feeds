@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:32:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:58:58 +0000</lastBuildDate>
+    <item>
+      <title>注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)</title>
+      <link>https://www.jpcert.or.jp/at/2026/at260037.html</link>
+      <description>注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)</description>
+      <guid isPermaLink="false">https://www.jpcert.or.jp/at/2026/at260037.html</guid>
+      <pubDate>Wed, 09 Dec 2026 13:58:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)</title>
+      <link>https://www.jpcert.or.jp/at/2026/at260038.html</link>
+      <description>注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)</description>
+      <guid isPermaLink="false">https://www.jpcert.or.jp/at/2026/at260038.html</guid>
+      <pubDate>Wed, 09 Dec 2026 13:58:58 +0000</pubDate>
+    </item>
     <item>
       <title>注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)</title>
       <link>https://www.jpcert.or.jp/at/2026/at260036.html</link>
@@ -31,25 +45,11 @@
       <pubDate>Mon, 26 Oct 2026 11:58:09 +0000</pubDate>
     </item>
     <item>
-      <title>注意喚起: 直近で相次いでいる国内組織における不正アクセスに関する注意喚起  (更新)</title>
-      <link>https://www.jpcert.or.jp/at/2026/at260030.html</link>
-      <description>注意喚起: 直近で相次いでいる国内組織における不正アクセスに関する注意喚起  (更新)</description>
-      <guid isPermaLink="false">https://www.jpcert.or.jp/at/2026/at260030.html</guid>
-      <pubDate>Fri, 23 Oct 2026 11:37:00 +0900</pubDate>
-    </item>
-    <item>
       <title>注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)</title>
       <link>https://www.jpcert.or.jp/at/2026/at260033.html</link>
       <description>注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)</description>
       <guid isPermaLink="false">https://www.jpcert.or.jp/at/2026/at260033.html</guid>
       <pubDate>Thu, 22 Oct 2026 13:11:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>注意喚起: SiteGuard Server EditionにおけるOSコマンドインジェクションの脆弱性（CVE-2026-106931）に関する注意喚起  (公開)</title>
-      <link>https://www.jpcert.or.jp/at/2026/at260032.html</link>
-      <description>注意喚起: SiteGuard Server EditionにおけるOSコマンドインジェクションの脆弱性（CVE-2026-106931）に関する注意喚起  (公開)</description>
-      <guid isPermaLink="false">https://www.jpcert.or.jp/at/2026/at260032.html</guid>
-      <pubDate>Wed, 14 Oct 2026 14:18:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
