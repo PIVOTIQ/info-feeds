@@ -13,7 +13,23 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:34:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:32:09 +0000</lastBuildDate>
+    <item>
+      <title>Your thoughts on AI, 2026</title>
+      <link>https://institute.anthropic.com/your-thoughts-on-ai</link>
+      <description>In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.</description>
+      <guid isPermaLink="false">https://institute.anthropic.com/your-thoughts-on-ai</guid>
+      <category>Societal Impacts</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The political economy of multi-agent governance</title>
+      <link>https://www.anthropic.com/research/multi-agent-governance</link>
+      <description>How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
+      <category>Societal Impacts</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A new dwarf planet, hidden in public data</title>
       <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
@@ -173,22 +189,6 @@
       <guid isPermaLink="false">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
       <category>Science</category>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Designing more efficient quantum circuits with Claude</title>
-      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-      <description>We gave Claude plain-language specifications for eight quantum circuits, along with an automated evaluator to check and score its designs. Working largely on its own, Claude improved on the best published circuits, in some cases by an order of magnitude or more, which could bring practical quantum computers closer than previously anticipated.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
-      <category>Science</category>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The AI expectations gap</title>
-      <link>https://www.anthropic.com/research/ai-expectations-gap</link>
-      <description>How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/ai-expectations-gap</guid>
-      <category>Economics</category>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How employment is changing at Anthropic</title>

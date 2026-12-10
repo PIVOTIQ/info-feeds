@@ -8,7 +8,39 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:56:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:30:24 +0000</lastBuildDate>
+    <item>
+      <title>0.176.0</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0</link>
+      <description>## New Features
+
+- Approval requests now go directly to you by default. Automatic review remains available through `approvals_reviewer`. (#66480)
+- Search archived chats from the Agents overview, browse their history, and press `R` to restore them. (#65659, #66184, #66360)
+- Paste multiple image files at once and view images in the transcript pager. (#66122, #66189)
+- With `config_tools` enabled, edit and approve proposed reasoning effort and subagent limits for the current session or save them as defaults. (#65897, #65907, #65909, #66127)
+- Compatible terminals can reopen saved local Codex conversations when restoring a pane. (#66383)
+- `codex exec --json` now reports message phases and subagent creation events. (#65606, #66223)
+
+## Bug Fixes
+
+- Switching between threads no longer drops parts of streaming replies or sends pending input to the wrong conversation. (#65646, #66239, #66510)
+- Cloud sessions recover completed replies and queued input after reconnecting. (#66115)
+- Legacy MCP servers can connect again when they reject discovery requests over HTTP or stdio. (#65734, #65753, #65754, #65755)
+- `codex exec review` exits with an error instead of hanging when Git cannot resolve the review target. (#66137)
+- Windows plugin installations now handle deeply nested repository paths. (#65786)
+- TypeScript SDK consumers no longer need to install the MCP SDK separately to resolve type declarations. (#66263)
+
+## Documentation
+
+- Updated the TypeScript SDK guide with build and watch workflows and instructions for running samples on Node.js 24. (#66071)
+
+## Chores
+
+- Reduced unnecessary terminal redraws and syntax highlighting when previewing large patches. (#66060, #66061)
+- Improved startup performance by loading configured plugins concurrently and skipping redundant skill discovery. (#66256, #66483)</description>
+      <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.176.0</guid>
+      <pubDate>Thu, 10 Dec 2026 19:52:23 +0000</pubDate>
+    </item>
     <item>
       <title>0.175.0</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0</link>
