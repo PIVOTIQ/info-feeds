@@ -8,7 +8,43 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:30:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:44:56 +0000</lastBuildDate>
+    <item>
+      <title>0.177.1</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.177.1</link>
+      <description>No description available</description>
+      <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.177.1</guid>
+      <pubDate>Fri, 11 Dec 2026 05:52:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>0.176.1</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.176.1</link>
+      <description>No description available</description>
+      <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.176.1</guid>
+      <pubDate>Fri, 11 Dec 2026 04:46:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>0.177.0</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0</link>
+      <description>## New Features
+
+- Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589)
+- Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599)
+- Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588)
+- View automation review cards and task statuses in Dot conversations. (#66536)
+- Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513)
+
+## Bug Fixes
+
+- Ensure steering messages sent during automatic compaction reach the next model request. (#66531)
+- Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559)
+- Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604)
+- Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517)
+- Preserve sandbox protections for workspace metadata when resuming workers. (#66576)
+- Fix copied clipboard contents disappearing on OpenBSD. (#66545)</description>
+      <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.177.0</guid>
+      <pubDate>Fri, 11 Dec 2026 00:32:06 +0000</pubDate>
+    </item>
     <item>
       <title>0.176.0</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0</link>
