@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:45:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:54:49 +0000</lastBuildDate>
     <item>
       <title>Coding Agent Harnesses Don’t Replace Good Judgment</title>
       <link>https://www.surgehq.ai/blog/coding-agent-harnesses-part-2</link>
@@ -491,6 +491,13 @@
       <description>RL on 2,209 Surge engineering tasks more than doubled GLM 5.3’s sudo L7 score and added 24.3pp on Terminal-Bench 4 by teaching judgment, not just code.</description>
       <guid isPermaLink="false">https://www.surgehq.ai/blog/teaching-engineering-judgment-glm-5-3</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reward Hacking Starts in the Environment</title>
+      <link>https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</link>
+      <description>We trained GLM-5.3 and Nemotron-3.5-Super on flawed RL environments to study how low-quality training data affects model behavior. On public coding benchmarks, 98 of 126 runs with moderate or serious problems still received full marks, revealing how flawed environments can reinforce shortcuts, rule-breaking, and misleading reporting.</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
