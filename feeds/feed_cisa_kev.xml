@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:08:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:19:38 +0000</lastBuildDate>
     <item>
       <title>CVE-2026-140097: Vite Vite — Vite Improper Encoding or Escaping of Output Vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
