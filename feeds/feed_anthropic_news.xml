@@ -13,7 +13,23 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:20:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:15:16 +0000</lastBuildDate>
+    <item>
+      <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+      <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+      <description>Policy principles for embedding independent evaluators in frontier AI companies</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+      <category>Policy</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
+      <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+      <description>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+      <category>Security</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
       <link>https://www.anthropic.com/news/risk-report-updates</link>

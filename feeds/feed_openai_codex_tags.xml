@@ -8,7 +8,40 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:21:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:14:40 +0000</lastBuildDate>
+    <item>
+      <title>0.178.0</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.178.0</link>
+      <description>## New Features
+
+- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)
+- In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)
+- Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. (#66826, #66867, #66941, #67294)
+- Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex. (#66774)
+- `/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783)
+- `codex exec --json` reports previously missing tool calls, hook prompts, and subagent activity. It also labels warnings so scripts can distinguish them from errors. (#66906)
+
+## Bug Fixes
+
+- Switching, resuming, or forking chats preserves each chat’s permissions and workspace folders. Codex holds queued prompts if it can’t confirm a permission change after reconnecting. (#67507, #67508, #67511, #67512, #67519)
+- `codex exec resume` and `codex exec fork` retain the saved model, provider, and reasoning effort unless overridden. Both now append piped input to an explicit prompt. (#66960, #67523)
+- `codex exec` waits for an active goal’s follow-up turns before returning the final answer. (#66928)
+- Reconnecting to Cloud recovers missed replies and keeps your draft editable. Codex holds messages for review when it can’t tell whether they were delivered. (#67295, #67361)
+- Linux and macOS sandboxes keep protected workspace metadata read-only when writable folders overlap. (#66733, #67048, #67096)
+- On Unix, Codex now stops child processes left behind by local MCP servers during shutdown or after startup fails. (#66779)
+
+## Documentation
+
+- The custom status line guide explains how to check which UI elements a Codex client supports and handle older clients. (#66773)
+- The app-server reference shows how to load images and tool output on demand when reading chat history. (#66785, #67260)
+
+## Chores
+
+- Linux x86-64 musl builds now run on older CPUs that lack AVX or BMI2. (#66998)
+- The exec server now handles up to 32 requests per connection concurrently by default. File changes and writes to each process’s standard input still run in order. (#66666, #67159, #67263)</description>
+      <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.178.0</guid>
+      <pubDate>Tue, 15 Dec 2026 22:13:51 +0000</pubDate>
+    </item>
     <item>
       <title>0.177.4</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.177.4</link>
