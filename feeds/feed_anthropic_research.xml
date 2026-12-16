@@ -13,7 +13,31 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:05:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:44:03 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic Economic Index report: Undercurrents</title>
+      <link>https://www.anthropic.com/research/economic-index-december-2026-report</link>
+      <description>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-december-2026-report</guid>
+      <category>Economics</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Economic Index data release: December 2026</title>
+      <link>https://www.anthropic.com/research/economic-index-data-release-december-2026</link>
+      <description>We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-data-release-december-2026</guid>
+      <category>Economics</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Evidence from scaling agents at Anthropic</title>
+      <link>https://www.anthropic.com/institute/scaling-agents</link>
+      <description>Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&amp;D and science.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/institute/scaling-agents</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Your thoughts on AI, 2026</title>
       <link>https://institute.anthropic.com/your-thoughts-on-ai</link>
@@ -181,30 +205,6 @@
       <guid isPermaLink="false">https://www.anthropic.com/research/early-progress-drug-development</guid>
       <category>Science</category>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>An alignment assessment of the UK AISI cybertesting incident</title>
-      <link>https://www.anthropic.com/research/alignment-assessment-ukaisi</link>
-      <description>In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/alignment-assessment-ukaisi</guid>
-      <category>Alignment</category>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Claude designed protein binders against scorpion neurotoxins</title>
-      <link>https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</link>
-      <description>We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
-      <category>Science</category>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Working at the frontier shapes expectations for the future</title>
-      <link>https://www.anthropic.com/research/expectations-for-the-future</link>
-      <description>We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/expectations-for-the-future</guid>
-      <category>Economics</category>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
