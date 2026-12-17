@@ -13,7 +13,14 @@
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership.html</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:40:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:02:51 +0000</lastBuildDate>
+    <item>
+      <title>グローバル従業員意識／職場環境調査「希望と不安」2026：人材のポテンシャルを競争力に変える</title>
+      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/hopes-and-fears2026.html</link>
+      <description>AIを成果につなげるために、AIを前提に仕事を抜本的に組み替え、再構築することが求められています。本レポートでは、PwCのグローバル調査を分析し、日本の状況にも触れながら、リーダーが第一歩を踏み出すための3つの重要なアクションを提示します。</description>
+      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/hopes-and-fears2026.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0919</pubDate>
+    </item>
     <item>
       <title>2027年地政学リスク展望</title>
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/geopolitical-risk2027.html</link>
@@ -64,17 +71,17 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0919</pubDate>
     </item>
     <item>
-      <title>衛星データで「観る」から「動かす」へ データとAIによる産業・業務変革の未来 FDE（Forward Deployed Engineer）の視点から考える「業務実装」</title>
-      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</link>
-      <description>本レポートでは、衛星データを企業内・外部データやAIと組み合わせることで生み出し得る経済価値と市場ポテンシャルを整理するとともに、データ活用が「観る」段階から、意思決定や実行を「動かす」段階へどのように広がるかを考察します。さらに、FDEの視点も踏まえ、衛星データを実際の企業業務へ組み込むための業務起点の実装アプローチを提示します。</description>
-      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
-    </item>
-    <item>
       <title>恐れなき委任\―AIとともに経営を動かすリスクガバナンスアーキテクチャ実証実験</title>
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/risk-governance-architecture.html</link>
       <description>AIに経営を任せると、何が起きるのか。PwCはオフィス内の仮設店舗で、AI自律運営の実証実験を行いました。本稿では、運営記録と10領域の専門家による評価をもとに、AI活用を成果につなげる条件と、企業が今取り組むべきリスクガバナンスの設計を考察します。</description>
       <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/risk-governance-architecture.html</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
+    </item>
+    <item>
+      <title>衛星データで「観る」から「動かす」へ データとAIによる産業・業務変革の未来 FDE（Forward Deployed Engineer）の視点から考える「業務実装」</title>
+      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</link>
+      <description>本レポートでは、衛星データを企業内・外部データやAIと組み合わせることで生み出し得る経済価値と市場ポテンシャルを整理するとともに、データ活用が「観る」段階から、意思決定や実行を「動かす」段階へどのように広がるかを考察します。さらに、FDEの視点も踏まえ、衛星データを実際の企業業務へ組み込むための業務起点の実装アプローチを提示します。</description>
+      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
     </item>
     <item>
@@ -83,13 +90,6 @@
       <description>スタートアップとの連携を通じて社会課題の解決と企業成長を両立する取り組みへの関心が高まっています。本稿では、事業会社20社へのヒアリングを基に、スタートアップとの調達・購買プロセスを比較・分析し、ディープテック領域におけるオープンイノベーションの成功率を高めるために有効な方法や成功要因を整理します。</description>
       <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/open-innovation.html</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0919</pubDate>
-    </item>
-    <item>
-      <title>AIを活用した営業オペレーションモデルの構築\―\―「狭く深く」をキーワードに営業価値を最大化する</title>
-      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/building-an-ai-driven-sales-operations-model.html</link>
-      <description>本レポートでは、AIを営業の個別業務ではなく業務フローに対して「狭く深く」組み込み、競争優位を生む営業オペレーションモデルを解説。また、人・組織・AIの協働や評価制度など、人材マネジメントの視点からも変革の進め方を提示します。</description>
-      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/building-an-ai-driven-sales-operations-model.html</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0919</pubDate>
     </item>
     <item>
       <title>スポーツ産業：新たな成長への道を切り開く\―スポーツ産業調査（第9版）\―</title>
