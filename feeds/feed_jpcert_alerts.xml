@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:41:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:09:11 +0000</lastBuildDate>
     <item>
       <title>注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)</title>
       <link>https://www.jpcert.or.jp/at/2026/at260040.html</link>
