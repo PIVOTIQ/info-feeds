@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:46:47 +0000</lastBuildDate>
     <item>
       <title>Coding Agent Harnesses Don’t Replace Good Judgment</title>
       <link>https://www.surgehq.ai/blog/coding-agent-harnesses-part-2</link>
@@ -505,6 +505,20 @@
       <description>Google’s Gemini Helium on 13 Surge benchmarks: #3 on our Tuesday@Work Index, #1 on DAYJOB: Healthcare and GDP.xlsx, behind on HANDBOOK.md.</description>
       <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-helium</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon’s Ergo Beat Opus 5.5 on DeepSWE. On Our Coding Benchmark, It Finished 26th of 27.</title>
+      <link>https://www.surgehq.ai/blog/amazon-ergo-coding-benchmarks</link>
+      <description>Amazon’s Ergo beat Claude Opus 5.5 on DeepSWE but finished 26th of 27 on Surge AI’s coding benchmark. What does that tell us?</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/amazon-ergo-coding-benchmarks</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>We Gave Five AI Agents a $200k Post-Training Budget. One Had to Improve Itself.</title>
+      <link>https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</link>
+      <description>We spent $106,472 testing whether five AI agents could post-train a smaller language model. We even asked one to improve itself. Here’s what happened.</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
