@@ -13,12 +13,28 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:30:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:10:22 +0000</lastBuildDate>
+    <item>
+      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <description>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</description>
+      <guid isPermaLink="false">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+      <category>Announcements</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Updating Claude’s constitution</title>
       <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
       <description>Updating Claude’s constitution</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <category>Policy</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <description>Piloting a speed limit on AI self-improvement</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
       <category>Policy</category>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
