@@ -13,7 +13,14 @@
       <link>https://anthropic.com/feed_anthropic_red.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:24:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:46:30 +0000</lastBuildDate>
+    <item>
+      <title>OSS Scanner: Early results and updates</title>
+      <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+      <description>OSS Scanner: Early results and updates</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/oss-scanner-dec-2026</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Containing AI agents with honeytokens</title>
       <link>https://www.anthropic.com/research/honeytokens</link>
@@ -174,13 +181,6 @@
       <description>Assessing Claude Mythos Preview’s cybersecurity capabilities</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/mythos-preview</guid>
       <pubDate>Tue, 07 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reverse engineering Claude's CVE-2026-2796 exploit</title>
-      <link>https://www.anthropic.com/research/exploit</link>
-      <description>Reverse engineering Claude's CVE-2026-2796 exploit</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/exploit</guid>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

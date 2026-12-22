@@ -13,7 +13,15 @@
       <link>https://anthropic.com/research/feed_anthropic_research.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:23:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:47:46 +0000</lastBuildDate>
+    <item>
+      <title>Will Claude discover dark matter? No, but it can help (a lot)</title>
+      <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
+      <description>In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
+      <category>Science</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>How AI is changing AI research</title>
       <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
@@ -197,14 +205,6 @@
       <guid isPermaLink="false">https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</guid>
       <category>Science</category>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI for scientific discovery: How researchers use Claude</title>
-      <link>https://www.anthropic.com/research/how-researchers-use-claude</link>
-      <description>We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.</description>
-      <guid isPermaLink="false">https://www.anthropic.com/research/how-researchers-use-claude</guid>
-      <category>Economics</category>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
