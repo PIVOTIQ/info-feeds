@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:08:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:12:10 +0000</lastBuildDate>
     <item>
       <title>注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)</title>
       <link>https://www.jpcert.or.jp/at/2026/at260042.html</link>
