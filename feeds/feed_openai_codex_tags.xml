@@ -8,7 +8,40 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:47:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:54:09 +0000</lastBuildDate>
+    <item>
+      <title>0.180.0</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
+      <description>## New Features
+
+- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)
+- Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)
+- Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)
+- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)
+- Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)
+- Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987)
+
+## Bug Fixes
+
+- Fixed `/export` silently omitting messages when conversation history was only partially loaded. (#68976)
+- Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review. (#68767)
+- Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows. (#68618)
+- Fixed Enter and Backspace not working correctly in external editors on Windows. (#68642)
+- Corrected right-to-left rendering for Markdown tables and prose containing inline hex colors. (#68760, #68908)
+- Fixed Linux sandbox permission enforcement across symlinks and bind mounts, and prevented concurrent sandbox runs from removing mount points still in use. (#68890, #68907)
+
+## Documentation
+
+- Added configuration examples for applying shared OpenTelemetry resource attributes to logs, traces, and metrics. (#68881)
+- Documented how app-server clients receive progress updates for long-running MCP tasks. (#68972)
+
+## Chores
+
+- Reduced project configuration discovery overhead by reusing Git checkout lookups and checking configuration directories concurrently. (#68969, #68970)
+- Enabled rotating TUI diagnostic logs by default and included recent session logs in diagnostic reports. (#68619, #68620)</description>
+      <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0</guid>
+      <pubDate>Wed, 23 Dec 2026 01:47:07 +0000</pubDate>
+    </item>
     <item>
       <title>0.179.0</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.179.0</link>
