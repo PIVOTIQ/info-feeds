@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:54:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:07:05 +0000</lastBuildDate>
     <item>
       <title>CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138442</link>

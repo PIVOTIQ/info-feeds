@@ -13,7 +13,14 @@
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership.html</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:56:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:08:09 +0000</lastBuildDate>
+    <item>
+      <title>国内企業2,084社が示すサイバーセキュリティの実態\―\―高まる経営層の関心と残る実効性の課題</title>
+      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/cybersecurity-survey-2026.html</link>
+      <description>サイバーセキュリティに対する経営層の関心は、かつてないほど高まっています。本稿では、PwCが国内企業2,084社を対象に実施した調査の結果を分析し、自組織のガバナンス体制を見直す際に役立つ主要なデータポイントを紹介します。</description>
+      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/cybersecurity-survey-2026.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0919</pubDate>
+    </item>
     <item>
       <title>食品・飲料企業の技術ブランディング\―\―見えにくい技術資産を「選ばれる理由」に変える</title>
       <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/technology-branding-for-food-beverage-companies.html</link>
@@ -90,13 +97,6 @@
       <description>本レポートでは、衛星データを企業内・外部データやAIと組み合わせることで生み出し得る経済価値と市場ポテンシャルを整理するとともに、データ活用が「観る」段階から、意思決定や実行を「動かす」段階へどのように広がるかを考察します。さらに、FDEの視点も踏まえ、衛星データを実際の企業業務へ組み込むための業務起点の実装アプローチを提示します。</description>
       <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/satellite-data-ai-business-transformation.html</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0919</pubDate>
-    </item>
-    <item>
-      <title>大企業等の事業会社とスタートアップの共成長を導くオープンイノベーションの実践 スタートアップ調達・購買の実態調査に基づく示唆</title>
-      <link>https://www.pwc.com/jp/ja/knowledge/thoughtleadership/open-innovation.html</link>
-      <description>スタートアップとの連携を通じて社会課題の解決と企業成長を両立する取り組みへの関心が高まっています。本稿では、事業会社20社へのヒアリングを基に、スタートアップとの調達・購買プロセスを比較・分析し、ディープテック領域におけるオープンイノベーションの成功率を高めるために有効な方法や成功要因を整理します。</description>
-      <guid isPermaLink="false">https://www.pwc.com/jp/ja/knowledge/thoughtleadership/open-innovation.html</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0919</pubDate>
     </item>
   </channel>
 </rss>
