@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:07:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:41:53 +0000</lastBuildDate>
     <item>
       <title>CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156442</link>
