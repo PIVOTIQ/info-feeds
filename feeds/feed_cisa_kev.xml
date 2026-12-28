@@ -8,7 +8,40 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:06:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:30:21 +0000</lastBuildDate>
+    <item>
+      <title>CVE-2026-152654: SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152654</link>
+      <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.
+
+Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Due date: 2026-12-31
+Known ransomware campaign use: Unknown</description>
+      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/CVE-2026-152654</guid>
+      <pubDate>Mon, 28 Dec 2026 20:30:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-139968: Six Apart Movable Type — Six Apart Movable Type Code Injection Vulnerability</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-139968</link>
+      <description>Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.
+
+Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Due date: 2026-12-31
+Known ransomware campaign use: Unknown</description>
+      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/CVE-2026-139968</guid>
+      <pubDate>Mon, 28 Dec 2026 20:30:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability</title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155261</link>
+      <description>Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.
+
+Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
+Due date: 2026-12-31
+Known ransomware campaign use: Unknown</description>
+      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/CVE-2026-155261</guid>
+      <pubDate>Mon, 28 Dec 2026 20:30:21 +0000</pubDate>
+    </item>
     <item>
       <title>CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156442</link>
@@ -1044,17 +1077,6 @@ Known ransomware campaign use: Unknown</description>
       <pubDate>Tue, 10 Nov 2026 22:41:32 +0000</pubDate>
     </item>
     <item>
-      <title>CVE-2026-123218: IBM Aspera Faspex — IBM Aspera Faspex Incorrect Authorization Vulnerability</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-123218</link>
-      <description>IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.
-
-Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Due date: 2026-11-12
-Known ransomware campaign use: Unknown</description>
-      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/CVE-2026-123218</guid>
-      <pubDate>Tue, 10 Nov 2026 01:50:15 +0000</pubDate>
-    </item>
-    <item>
       <title>CVE-2026-102895: GPUStack GPUStack — GPUStack Improper Authentication Vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-102895</link>
       <description>GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.
@@ -1086,28 +1108,6 @@ Due date: 2026-11-12
 Known ransomware campaign use: Unknown</description>
       <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/CVE-2026-116779</guid>
       <pubDate>Mon, 09 Nov 2026 18:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-19868: SonicWall SonicOS SSLVPN — SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-19868</link>
-      <description>SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).
-
-Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Due date: 2026-11-20
-Known ransomware campaign use: Unknown</description>
-      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/CVE-2026-19868</guid>
-      <pubDate>Fri, 06 Nov 2026 22:35:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>CVE-2024-27834: Apple Multiple Products — Apple Multiple Products Improper Authentication Vulnerability</title>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2024-27834</link>
-      <description>Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.
-
-Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.
-Due date: 2026-11-18
-Known ransomware campaign use: Unknown</description>
-      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/CVE-2024-27834</guid>
-      <pubDate>Thu, 05 Nov 2026 01:12:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
