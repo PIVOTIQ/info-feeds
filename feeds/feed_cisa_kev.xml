@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:53:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:06:07 +0000</lastBuildDate>
     <item>
       <title>CVE-2026-160777: Halo Service Solutions HaloPSA — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160777</link>
